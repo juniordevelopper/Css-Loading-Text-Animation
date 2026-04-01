@@ -9,7 +9,7 @@
 ### 🌟 Overview
 Welcome to the **Css Loading Text Animation** project! This project demonstrates a highly creative text loader where letters emerge from square boxes in an alternating top-and-bottom sliding motion. It combines advanced CSS pseudo-elements (`::before`) and JavaScript string manipulation for dynamic generation.
 
-[📺 Watch Live Demo](https://github.io)
+[📺 Watch Live Demo](https://juniordevelopper.github.io/Css-Loading-Text-Animation/)
 
 ---
 
